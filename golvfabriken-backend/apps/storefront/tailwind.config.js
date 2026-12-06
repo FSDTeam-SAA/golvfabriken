@@ -1,9 +1,4 @@
 import tailwindcssAnimate from "tailwindcss-animate";
-import { createRequire } from 'module';
-
-var require = createRequire(import.meta.url);
-var module = { exports: {} };
-
 export default {
   darkMode: "class",
   content: ["./src/**/*.{js,ts,jsx,tsx}"],
