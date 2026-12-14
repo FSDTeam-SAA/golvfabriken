@@ -37,4 +37,7 @@ pnpm-debug.log*
 implementation_plan.md
 walkthrough.md
 golvfabriken credentials
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
